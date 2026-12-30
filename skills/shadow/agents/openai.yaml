@@ -1,0 +1,3 @@
+interface:
+  display_name: "shadow"
+  short_description: "按目标模型调试视频提示词，核对光影、焦段、连戏与对白时序"
